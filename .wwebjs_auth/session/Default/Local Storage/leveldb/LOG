@@ -1,0 +1,21 @@
+2026/07/30-10:56:31.858 53ec Reusing MANIFEST C:\Users\QXC\Desktop\workspace\clientops\whatsapp-service\.wwebjs_auth\session\Default\Local Storage\leveldb/MANIFEST-000001
+2026/07/30-10:56:31.877 53ec Recovering log #8
+2026/07/30-10:56:31.880 53ec Reusing old log C:\Users\QXC\Desktop\workspace\clientops\whatsapp-service\.wwebjs_auth\session\Default\Local Storage\leveldb/000008.log 
+2026/07/30-11:16:43.129 53ec Level-0 table #12: started
+2026/07/30-11:16:43.134 53ec Level-0 table #12: 15607 bytes OK
+2026/07/30-11:16:43.136 53ec Delete type=0 #8
+2026/07/30-21:09:33.406 21b4 Level-0 table #14: started
+2026/07/30-21:09:33.420 21b4 Level-0 table #14: 15579 bytes OK
+2026/07/30-21:09:33.424 21b4 Delete type=0 #11
+2026/07/31-04:39:59.083 21b4 Level-0 table #16: started
+2026/07/31-04:39:59.100 21b4 Level-0 table #16: 15087 bytes OK
+2026/07/31-04:39:59.106 21b4 Delete type=0 #13
+2026/07/31-04:39:59.108 21b4 Compacting 4@0 + 1@1 files
+2026/07/31-04:39:59.119 21b4 Generated table #17@0: 45 keys, 4656 bytes
+2026/07/31-04:39:59.119 21b4 Compacted 4@0 + 1@1 files => 4656 bytes
+2026/07/31-04:39:59.121 21b4 compacted to: files[ 0 1 1 0 0 0 0 ]
+2026/07/31-04:39:59.122 21b4 Delete type=2 #7
+2026/07/31-04:39:59.122 21b4 Delete type=2 #9
+2026/07/31-04:39:59.123 21b4 Delete type=2 #12
+2026/07/31-04:39:59.123 21b4 Delete type=2 #14
+2026/07/31-04:39:59.123 21b4 Delete type=2 #16
